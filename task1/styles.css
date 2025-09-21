@@ -1,0 +1,90 @@
+body, h1, h2, p, ul {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(to right, #fff0f5, #e1bee7);
+  min-height: 100vh;
+  position: relative;
+  color: #ad1457; 
+}
+
+.header {
+  background-color: #ad1457;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.navbar {
+  background-color: #f8bbd0; 
+  text-align: center;
+  padding: 10px 0;
+}
+
+.navbar a {
+  display: inline-block;
+  color: #ad1457;
+  text-decoration: none;
+  padding: 8px 16px;
+  margin: 0 5px;
+  border-radius: 6px; 
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  background-color: #ad1457; 
+  color: white; 
+}
+
+.container {
+  width: 90%;
+  margin: 20px auto;
+  overflow: auto; 
+}
+
+.sidebar {
+  float: left;
+  width: 25%;
+  background-color: white; 
+  padding: 15px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 6px; 
+  transition: 0.3s;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.sidebar li {
+  margin-bottom: 10px;
+}
+
+.main {
+  float: left;
+  width: 70%; 
+  background-color: white;
+  padding: 15px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  margin-left: 5%; 
+  border-radius: 6px; 
+  transition: 0.3s;
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #ad1457;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  clear: both;
+}
